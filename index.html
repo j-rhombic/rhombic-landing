@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rhombic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:     #F2D655;
+      --text:   #111111;
+      --accent: #CC44CC;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Sora', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .bg svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 2rem;
+      max-width: 620px;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 8vw, 6rem);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: lowercase;
+      color: var(--text);
+      margin-bottom: 1.2rem;
+    }
+
+    h2 {
+      font-size: clamp(0.78rem, 2vw, 1rem);
+      font-weight: 300;
+      letter-spacing: 0.18em;
+      text-transform: lowercase;
+      color: var(--text);
+      opacity: 0.65;
+      margin-bottom: 2.8rem;
+      line-height: 1.8;
+    }
+
+    .coming-soon {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .email {
+      display: block;
+      margin-top: 1.4rem;
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: var(--text);
+      opacity: 0.55;
+      text-decoration: none;
+    }
+
+    .email:hover {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+
+      <!-- Large dark background shapes -->
+      <polygon points="640,10 840,120 640,230 440,120"   fill="#111111" opacity="0.06" transform="rotate(12,640,120)"/>
+      <polygon points="160,550 330,650 160,750 -10,650"  fill="#111111" opacity="0.05" transform="rotate(-18,160,650)"/>
+      <polygon points="400,300 620,430 400,560 180,430"  fill="#111111" opacity="0.04" transform="rotate(40,400,430)"/>
+      <polygon points="95,145 190,200 95,255 0,200"      fill="#111111" opacity="0.06" transform="rotate(-22,95,200)"/>
+      <polygon points="500,635 630,710 500,785 370,710"  fill="#111111" opacity="0.05" transform="rotate(22,500,710)"/>
+      <polygon points="710,650 795,700 710,750 625,700"  fill="#111111" opacity="0.05" transform="rotate(28,710,700)"/>
+
+      <!-- Magenta accent shapes -->
+      <polygon points="700,455 810,520 700,585 590,520"  fill="#CC44CC" opacity="0.18" transform="rotate(8,700,520)"/>
+      <polygon points="360,113 415,145 360,177 305,145"  fill="#CC44CC" opacity="0.22" transform="rotate(18,360,145)"/>
+      <polygon points="610,272 675,310 610,348 545,310"  fill="#CC44CC" opacity="0.16" transform="rotate(50,610,310)"/>
+      <polygon points="460,532 508,560 460,588 412,560"  fill="#CC44CC" opacity="0.18" transform="rotate(-28,460,560)"/>
+      <polygon points="760,218 798,240 760,262 722,240"  fill="#CC44CC" opacity="0.20" transform="rotate(-42,760,240)"/>
+
+      <!-- Outline shapes -->
+      <polygon points="550,128 640,180 550,232 460,180"  fill="none" stroke="#111111" stroke-width="1" opacity="0.12" transform="rotate(-15,550,180)"/>
+      <polygon points="200,712 265,750 200,788 135,750"  fill="none" stroke="#CC44CC" stroke-width="1" opacity="0.35" transform="rotate(20,200,750)"/>
+      <polygon points="255,316 330,360 255,404 180,360"  fill="none" stroke="#111111" stroke-width="0.8" opacity="0.10" transform="rotate(-35,255,360)"/>
+
+      <!-- Small dark accents -->
+      <polygon points="140,425 200,460 140,495 80,460"   fill="#111111" opacity="0.06" transform="rotate(-12,140,460)"/>
+      <polygon points="290,619 360,660 290,701 220,660"  fill="#111111" opacity="0.05" transform="rotate(14,290,660)"/>
+      <polygon points="45,345 87,370 45,395 3,370"       fill="#111111" opacity="0.05" transform="rotate(6,45,370)"/>
+
+    </svg>
+  </div>
+
+  <div class="content">
+    <h1>Rhombic</h1>
+    <h2>designing and making for screen, stage and the everyday</h2>
+    <p class="coming-soon">Full website coming soon</p>
+    <a class="email" href="mailto:hello@rhombic.co.uk">hello@rhombic.co.uk</a>
+  </div>
+
+</body>
+</html>
